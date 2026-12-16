@@ -1,5 +1,7 @@
 # Affirmative Resolution of Dniester Notebook Problem 3.38 (A. E. Zalessky)
 
+[![Verify Lean 4](https://github.com/sntntHb/dniester-problem-3-38-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/dniester-problem-3-38-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264878.svg)](https://doi.org/10.5281/zenodo.25264878)
+
 [![unsolved-science PR #4907](https://img.shields.io/badge/unsolved--science-PR%20%234907-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4907)
 
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the affirmative resolution of **Problem 3.38** (posed by **A. E. Zalessky**) from *The Dniester Notebook: Unsolved Problems in the Theory of Rings and Modules* (4th ed., 1993; English translation, 2006; `MATH-10009`), proved in strictly greater generality for **arbitrary finite groups** (not necessarily Abelian).
