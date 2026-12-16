@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Affirmative Resolution of Dniester Notebook Problem 3.38 (A. E. Zalessky)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/dniester-problem-3-38-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
